@@ -1,0 +1,10 @@
+/fine_tuned_model
+/extraction/extraction_model
+/extraction/ner_output
+/results
+.venv
+*.txt
+/spacy/combined_pipeline
+/spacy/ner_model
+/spacy/textcat_model
+/spacy/metrics.csv

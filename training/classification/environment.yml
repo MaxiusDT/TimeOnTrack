@@ -1,0 +1,22 @@
+name: mon_env_nlp_classification_standard
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - scikit-learn
+  - numpy
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pip:
+      - transformers
+      - datasets
+      - evaluate
+      - ipykernel
+      - jupyterlab
+      - notebook
+      - accelerate
